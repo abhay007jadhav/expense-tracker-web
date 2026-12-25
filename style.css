@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #1f2933;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 16px 48px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  color: #14532d;
+}
+
+header p {
+  margin: 0;
+  color: #52606d;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(31, 41, 51, 0.06);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+#expense-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+
+.field label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bcccdc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #16a34a;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #15803d;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: center;
+}
+
+.summary .label {
+  display: block;
+  color: #52606d;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.summary strong {
+  font-size: 1.4rem;
+  color: #14532d;
+}
+
+.category-list,
+.expense-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.category-list li,
+.expense-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #e4e7eb;
+}
+
+.category-list li:last-child,
+.expense-list li:last-child {
+  border-bottom: none;
+}
+
+.expense-info small {
+  display: block;
+  color: #52606d;
+  margin-top: 3px;
+}
+
+.expense-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.delete-btn {
+  padding: 7px 12px;
+  background: #dc2626;
+  font-size: 0.85rem;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+.empty {
+  color: #7b8794;
+  margin: 0;
+}
+
+@media (max-width: 520px) {
+  .summary {
+    flex-direction: column;
+  }
+}
